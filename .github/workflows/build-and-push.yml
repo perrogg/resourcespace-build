@@ -9,7 +9,7 @@ on:
       - Dockerfile
       - cronjob
       - entrypoint.sh
-      - .github/workflows/publish.yml
+      - .github/workflows/build-and-push.yml
   workflow_dispatch:
 
 env:
